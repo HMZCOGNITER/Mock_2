@@ -28,3 +28,6 @@ else:
     st.error("Your water quality is poor, and has a high chance of being contawminated. Please consider checking with a water quality expert and your local water provider for more information.")
     st.metric("Water Safety Score", score)
 st.caption("A score of 0 to 50 is considered poor, 50 to 80 is considered moderate, and 80 to 100 is considered good.")
+
+st.subheader("Contaminant Levels")
+st.dataframe(latest[["contaminant", "value", "mcl"]].rename(columns={"value": "Latest Value", "mcl": "MCL"}).set_index("contaminant"))
