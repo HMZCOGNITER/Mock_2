@@ -1,0 +1,9 @@
+contaminant,mcl,unit,category,health_effect
+Nitrate,10.0,mg/L,Agricultural,High levels are dangerous for infants (blue-baby syndrome) and pregnant women.
+Arsenic,0.01,mg/L,Naturally occurring,Long-term exposure raises cancer and cardiovascular risk.
+Lead,0.015,mg/L,Plumbing,No safe level for children; affects brain development.
+TTHM,0.08,mg/L,Disinfection byproduct,Formed when chlorine reacts with organics; long-term cancer risk.
+HAA5,0.06,mg/L,Disinfection byproduct,Disinfection byproduct linked to long-term cancer risk.
+"1,2,3-TCP",5e-06,mg/L,Industrial/agricultural,Legacy soil fumigant; classified as a likely human carcinogen.
+Uranium,30.0,ug/L,Naturally occurring,Long-term exposure can damage kidneys; also a low-level radiation source.
+Chromium-6,0.01,mg/L,Industrial,Linked to cancer when ingested over many years.

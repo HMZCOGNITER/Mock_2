@@ -1,0 +1,14 @@
+system_id,name,county,population,source_type,risk_profile
+CA1010001,City of Fresno Water Division,Fresno,540000,Groundwater,central_valley_high
+CA1010002,Clovis Public Utilities,Fresno,120000,Groundwater,central_valley_moderate
+CA1010003,Selma Water Department,Fresno,25000,Groundwater,central_valley_high
+CA1510001,City of Bakersfield Water Resources,Kern,400000,Groundwater,central_valley_high
+CA1510002,California Water Service - Bakersfield,Kern,170000,Groundwater,central_valley_high
+CA1510003,Arvin Community Services District,Kern,20000,Groundwater,central_valley_high
+CA5410001,City of Visalia Water,Tulare,140000,Groundwater,central_valley_moderate
+CA5410002,City of Tulare Public Works,Tulare,70000,Groundwater,central_valley_high
+CA5410003,Porterville Water Department,Tulare,62000,Groundwater,central_valley_moderate
+CA5010001,Modesto Irrigation District (Domestic),Stanislaus,220000,Surface water,central_valley_moderate
+CA3810001,San Francisco PUC (Hetch Hetchy),San Francisco,880000,Surface water,urban_clean
+CA1910001,LADWP,Los Angeles,4000000,Surface water,urban_clean
+CA3710001,City of San Diego Public Utilities,San Diego,1380000,Surface water,urban_clean

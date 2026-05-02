@@ -1,0 +1,101 @@
+system_id,violation_date,contaminant,severity,status,description
+CA1010001,2025-01-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 12.701953 mg/L (MCL 10.0 mg/L).
+CA1010001,2025-02-01,Nitrate,Tier 2 - Non-acute,Open,Nitrate measured at 15.464374 mg/L (MCL 10.0 mg/L).
+CA1010001,2025-09-01,Nitrate,Tier 1 - Acute,Returned to Compliance,Nitrate measured at 10.133615 mg/L (MCL 10.0 mg/L).
+CA1010001,2025-01-01,Arsenic,Tier 3 - Monitoring,Resolved,Arsenic measured at 0.014655 mg/L (MCL 0.01 mg/L).
+CA1010001,2025-05-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.011314 mg/L (MCL 0.01 mg/L).
+CA1010001,2025-10-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.010987 mg/L (MCL 0.01 mg/L).
+CA1010001,2024-10-01,TTHM,Tier 3 - Monitoring,Resolved,TTHM measured at 0.111768 mg/L (MCL 0.08 mg/L).
+CA1010001,2024-08-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010001,2024-11-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010001,2025-01-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010001,2025-07-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010001,2025-10-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010001,2024-10-01,Uranium,Tier 2 - Non-acute,Returned to Compliance,Uranium measured at 35.184404 ug/L (MCL 30.0 ug/L).
+CA1010001,2024-10-01,Chromium-6,Tier 3 - Monitoring,Open,Chromium-6 measured at 0.017884 mg/L (MCL 0.01 mg/L).
+CA1010002,2025-09-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 10.371199 mg/L (MCL 10.0 mg/L).
+CA1010002,2025-02-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2024-07-01,Nitrate,Tier 3 - Monitoring,Resolved,Nitrate measured at 12.516556 mg/L (MCL 10.0 mg/L).
+CA1010003,2024-11-01,Nitrate,Tier 3 - Monitoring,Returned to Compliance,Nitrate measured at 10.073591 mg/L (MCL 10.0 mg/L).
+CA1010003,2025-01-01,Nitrate,Tier 3 - Monitoring,Resolved,Nitrate measured at 16.996085 mg/L (MCL 10.0 mg/L).
+CA1010003,2026-03-01,Nitrate,Tier 2 - Non-acute,Returned to Compliance,Nitrate measured at 13.190046 mg/L (MCL 10.0 mg/L).
+CA1010003,2024-09-01,Arsenic,Tier 2 - Non-acute,Returned to Compliance,Arsenic measured at 0.010775 mg/L (MCL 0.01 mg/L).
+CA1010003,2024-06-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2024-07-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2024-09-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2024-12-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2025-04-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2025-08-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2025-12-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 5e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2026-01-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1010003,2025-12-01,Uranium,Tier 2 - Non-acute,Resolved,Uranium measured at 32.742224 ug/L (MCL 30.0 ug/L).
+CA1510001,2024-09-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 11.257464 mg/L (MCL 10.0 mg/L).
+CA1510001,2024-10-01,Nitrate,Tier 2 - Non-acute,Returned to Compliance,Nitrate measured at 10.730394 mg/L (MCL 10.0 mg/L).
+CA1510001,2024-09-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.010088 mg/L (MCL 0.01 mg/L).
+CA1510001,2024-11-01,Arsenic,Tier 3 - Monitoring,Resolved,Arsenic measured at 0.017472 mg/L (MCL 0.01 mg/L).
+CA1510001,2025-03-01,Arsenic,Tier 2 - Non-acute,Returned to Compliance,Arsenic measured at 0.010451 mg/L (MCL 0.01 mg/L).
+CA1510001,2025-06-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.010634 mg/L (MCL 0.01 mg/L).
+CA1510001,2024-07-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2024-09-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2024-11-01,"1,2,3-TCP",Tier 3 - Monitoring,Open,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-03-01,"1,2,3-TCP",Tier 2 - Non-acute,Returned to Compliance,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-04-01,"1,2,3-TCP",Tier 1 - Acute,Resolved,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-08-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 1.1e-05 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-09-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 1e-05 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-12-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 1.6e-05 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2026-01-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2026-02-01,"1,2,3-TCP",Tier 2 - Non-acute,Returned to Compliance,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2026-03-01,"1,2,3-TCP",Tier 1 - Acute,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510001,2025-02-01,Chromium-6,Tier 2 - Non-acute,Open,Chromium-6 measured at 0.011429 mg/L (MCL 0.01 mg/L).
+CA1510002,2025-06-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 11.028417 mg/L (MCL 10.0 mg/L).
+CA1510002,2025-07-01,Nitrate,Tier 3 - Monitoring,Returned to Compliance,Nitrate measured at 14.398152 mg/L (MCL 10.0 mg/L).
+CA1510002,2025-08-01,Nitrate,Tier 3 - Monitoring,Resolved,Nitrate measured at 10.949642 mg/L (MCL 10.0 mg/L).
+CA1510002,2025-12-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 12.104989 mg/L (MCL 10.0 mg/L).
+CA1510002,2024-08-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.010279 mg/L (MCL 0.01 mg/L).
+CA1510002,2025-02-01,Arsenic,Tier 2 - Non-acute,Returned to Compliance,Arsenic measured at 0.012897 mg/L (MCL 0.01 mg/L).
+CA1510002,2024-08-01,HAA5,Tier 2 - Non-acute,Resolved,HAA5 measured at 0.07028 mg/L (MCL 0.06 mg/L).
+CA1510002,2024-05-01,"1,2,3-TCP",Tier 1 - Acute,Returned to Compliance,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510002,2024-10-01,"1,2,3-TCP",Tier 2 - Non-acute,Open,"1,2,3-TCP measured at 1.2e-05 mg/L (MCL 5e-06 mg/L)."
+CA1510002,2024-12-01,"1,2,3-TCP",Tier 3 - Monitoring,Returned to Compliance,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510002,2025-08-01,"1,2,3-TCP",Tier 1 - Acute,Returned to Compliance,"1,2,3-TCP measured at 5e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510002,2026-04-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2025-04-01,Nitrate,Tier 1 - Acute,Resolved,Nitrate measured at 12.971211 mg/L (MCL 10.0 mg/L).
+CA1510003,2024-12-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.011027 mg/L (MCL 0.01 mg/L).
+CA1510003,2025-01-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.011466 mg/L (MCL 0.01 mg/L).
+CA1510003,2025-09-01,Arsenic,Tier 3 - Monitoring,Resolved,Arsenic measured at 0.010052 mg/L (MCL 0.01 mg/L).
+CA1510003,2025-11-01,Arsenic,Tier 2 - Non-acute,Open,Arsenic measured at 0.010634 mg/L (MCL 0.01 mg/L).
+CA1510003,2026-04-01,Arsenic,Tier 2 - Non-acute,Returned to Compliance,Arsenic measured at 0.012841 mg/L (MCL 0.01 mg/L).
+CA1510003,2025-02-01,Lead,Tier 3 - Monitoring,Resolved,Lead measured at 0.021581 mg/L (MCL 0.015 mg/L).
+CA1510003,2025-11-01,TTHM,Tier 3 - Monitoring,Resolved,TTHM measured at 0.087713 mg/L (MCL 0.08 mg/L).
+CA1510003,2025-09-01,HAA5,Tier 3 - Monitoring,Resolved,HAA5 measured at 0.105942 mg/L (MCL 0.06 mg/L).
+CA1510003,2026-02-01,HAA5,Tier 1 - Acute,Resolved,HAA5 measured at 0.075903 mg/L (MCL 0.06 mg/L).
+CA1510003,2024-05-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 5e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2024-07-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2024-12-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2025-04-01,"1,2,3-TCP",Tier 2 - Non-acute,Returned to Compliance,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2025-10-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2026-02-01,"1,2,3-TCP",Tier 2 - Non-acute,Returned to Compliance,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2026-03-01,"1,2,3-TCP",Tier 3 - Monitoring,Resolved,"1,2,3-TCP measured at 8e-06 mg/L (MCL 5e-06 mg/L)."
+CA1510003,2025-12-01,Uranium,Tier 3 - Monitoring,Resolved,Uranium measured at 36.636676 ug/L (MCL 30.0 ug/L).
+CA1510003,2026-01-01,Chromium-6,Tier 2 - Non-acute,Resolved,Chromium-6 measured at 0.012193 mg/L (MCL 0.01 mg/L).
+CA5410002,2024-10-01,Nitrate,Tier 3 - Monitoring,Open,Nitrate measured at 16.448096 mg/L (MCL 10.0 mg/L).
+CA5410002,2025-05-01,Nitrate,Tier 2 - Non-acute,Returned to Compliance,Nitrate measured at 14.088843 mg/L (MCL 10.0 mg/L).
+CA5410002,2025-06-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 16.551922 mg/L (MCL 10.0 mg/L).
+CA5410002,2025-08-01,Nitrate,Tier 2 - Non-acute,Resolved,Nitrate measured at 10.630592 mg/L (MCL 10.0 mg/L).
+CA5410002,2025-12-01,Nitrate,Tier 3 - Monitoring,Returned to Compliance,Nitrate measured at 19.052355 mg/L (MCL 10.0 mg/L).
+CA5410002,2025-10-01,Arsenic,Tier 2 - Non-acute,Resolved,Arsenic measured at 0.011877 mg/L (MCL 0.01 mg/L).
+CA5410002,2025-02-01,TTHM,Tier 2 - Non-acute,Returned to Compliance,TTHM measured at 0.082385 mg/L (MCL 0.08 mg/L).
+CA5410002,2024-05-01,HAA5,Tier 3 - Monitoring,Resolved,HAA5 measured at 0.099962 mg/L (MCL 0.06 mg/L).
+CA5410002,2024-11-01,HAA5,Tier 2 - Non-acute,Returned to Compliance,HAA5 measured at 0.066558 mg/L (MCL 0.06 mg/L).
+CA5410002,2025-08-01,HAA5,Tier 3 - Monitoring,Resolved,HAA5 measured at 0.085015 mg/L (MCL 0.06 mg/L).
+CA5410002,2024-06-01,"1,2,3-TCP",Tier 2 - Non-acute,Open,"1,2,3-TCP measured at 7e-06 mg/L (MCL 5e-06 mg/L)."
+CA5410002,2024-11-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA5410002,2024-12-01,"1,2,3-TCP",Tier 3 - Monitoring,Open,"1,2,3-TCP measured at 1e-05 mg/L (MCL 5e-06 mg/L)."
+CA5410002,2025-11-01,"1,2,3-TCP",Tier 2 - Non-acute,Returned to Compliance,"1,2,3-TCP measured at 9e-06 mg/L (MCL 5e-06 mg/L)."
+CA5410002,2025-12-01,"1,2,3-TCP",Tier 2 - Non-acute,Resolved,"1,2,3-TCP measured at 6e-06 mg/L (MCL 5e-06 mg/L)."
+CA5410002,2026-01-01,Chromium-6,Tier 2 - Non-acute,Resolved,Chromium-6 measured at 0.014643 mg/L (MCL 0.01 mg/L).
+CA5410003,2025-08-01,Lead,Tier 3 - Monitoring,Resolved,Lead measured at 0.024334 mg/L (MCL 0.015 mg/L).
+CA5410003,2025-09-01,HAA5,Tier 3 - Monitoring,Returned to Compliance,HAA5 measured at 0.101978 mg/L (MCL 0.06 mg/L).
+CA5010001,2026-03-01,Nitrate,Tier 3 - Monitoring,Resolved,Nitrate measured at 10.126113 mg/L (MCL 10.0 mg/L).
+CA1910001,2026-03-01,TTHM,Tier 2 - Non-acute,Returned to Compliance,TTHM measured at 0.124672 mg/L (MCL 0.08 mg/L).
+CA3710001,2026-04-01,TTHM,Tier 2 - Non-acute,Open,TTHM measured at 0.138373 mg/L (MCL 0.08 mg/L).
